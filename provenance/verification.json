@@ -1,0 +1,41 @@
+[
+  {
+    "name": "vocfoggy",
+    "imported_mmdet": "/data/qinhui/codes/fog_causal_paper_20261208/mmdet/__init__.py",
+    "checkpoint_sha256": "07bc4495c66dc0f054f30eb0ce3f33d15c0c027962c98ce37d4a0f782c8d1374",
+    "exact_state_tensors": 398,
+    "strict_load_passed": true,
+    "all_tensors_finite": true,
+    "synthetic_inference_passed": true,
+    "synthetic_detection_count": 0,
+    "real_test_pipeline_passed": true,
+    "first_test_image": "/data/qinhui/data/VOC_filtered_5classes/coco_fmt/test/000001_0.13.jpg",
+    "test_dataset_size": 2795
+  },
+  {
+    "name": "foc",
+    "imported_mmdet": "/data/qinhui/codes/fog_causal_paper_20261208/mmdet/__init__.py",
+    "checkpoint_sha256": "7f731175651fc9455dccfd669f5707592a1995f57d597aaf1589c5917be41ee7",
+    "exact_state_tensors": 398,
+    "strict_load_passed": true,
+    "all_tensors_finite": true,
+    "synthetic_inference_passed": true,
+    "synthetic_detection_count": 30,
+    "real_test_pipeline_passed": true,
+    "first_test_image": "/data/qinhui/data/cityscapes/leftImg8bit_foggy_detach/0.01/val/frankfurt/frankfurt_000001_043395_leftImg8bit.png",
+    "test_dataset_size": 500
+  },
+  {
+    "name": "rtts",
+    "imported_mmdet": "/data/qinhui/codes/fog_causal_paper_20261208/mmdet/__init__.py",
+    "checkpoint_sha256": "a6e38f1d6921eff9ff975332f994b16d26c248fd5fd5ba243e6c0995e909291d",
+    "exact_state_tensors": 398,
+    "strict_load_passed": true,
+    "all_tensors_finite": true,
+    "synthetic_inference_passed": true,
+    "synthetic_detection_count": 0,
+    "real_test_pipeline_passed": true,
+    "first_test_image": "/data/qinhui/data/RTTS/coco_fmt4/test/AM_Google_019.png",
+    "test_dataset_size": 618
+  }
+]

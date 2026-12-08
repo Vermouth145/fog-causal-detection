@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+work_dirs/
+*.log
+
+# Published as versioned GitHub Release assets.
+checkpoints/*.pth
+checkpoints/*.part

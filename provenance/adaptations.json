@@ -1,0 +1,14 @@
+[
+  "vocfoggy: export a fully resolved config from checkpoint meta.cfg; change only dictionary path, work_dir and resume=False",
+  "foc: export a fully resolved config from checkpoint meta.cfg; change only dictionary path, work_dir and resume=False",
+  "rtts: export a fully resolved config from checkpoint meta.cfg; change only dictionary path, work_dir and resume=False",
+  "tools/train.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/test.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/analysis_tools/extract_fog_features.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/dictionary/dic_extract_EMA_with_prior.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/dictionary/dic_extract_EMA_with_prior_voc.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/dictionary/dic_extract_EMA_with_prior_rtts.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/dictionary/merge_fog_level_dict_with_prior.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/dictionary/merge_prototypes_with_empirical_prior.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3",
+  "tools/dictionary/validate_fog_dictionary.py: bootstrap imports and working directory to the new project; train.py no longer forces GPU 3"
+]

@@ -1,0 +1,11 @@
+{
+  "FPB and ResNet_FG": "mmdet/models/backbones/resnet_fg.py",
+  "FPB loss integration": "mmdet/models/detectors/faster_rcnn_fg.py",
+  "CIM and gated semantic fusion": "mmdet/models/roi_heads/bbox_heads/convfc_bbox_head_interve.py",
+  "Mask datasets (VOCfoggy, RTTS)": "mmdet/datasets/coco_mask.py",
+  "Mask dataset (FOC)": "mmdet/datasets/cityscapes.py",
+  "Mask loading": "mmdet/datasets/transforms/loading.py",
+  "Mask resize and flip": "mmdet/datasets/transforms/transforms.py",
+  "Mask packing": "mmdet/datasets/transforms/formatting.py",
+  "Mask-aware data preprocessing": "mmdet/models/data_preprocessors/data_preprocessor.py"
+}

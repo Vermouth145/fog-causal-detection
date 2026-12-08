@@ -1,0 +1,101 @@
+[
+  {
+    "name": "vocfoggy",
+    "source_checkpoint": "/data/qinhui/codes/mmdetection/ckpt/voc_hazy/seed42/random1/intervention/faster-rcnn-r50_fpn_1x_Mine_k15_decouple_fg_bceLoss_weight0.5/epoch_12.pth",
+    "checkpoint": "checkpoints/vocfoggy.pth",
+    "checkpoint_sha256": "07bc4495c66dc0f054f30eb0ce3f33d15c0c027962c98ce37d4a0f782c8d1374",
+    "epoch": 12,
+    "config": "configs/paper/vocfoggy.py",
+    "detector": "FasterRCNN_FG",
+    "backbone": "ResNet_FG",
+    "bbox_head": "Shared2FCBBoxHead_Decouple_Interve",
+    "num_classes": 5,
+    "classes": [
+      "bicycle",
+      "bus",
+      "car",
+      "motorbike",
+      "person"
+    ],
+    "learning_rate": 0.001,
+    "foreground_loss_weight": 0.5,
+    "dictionary": {
+      "source": "/data/qinhui/codes/mmdetection/ckpt/voc_confounder_dict_k15_with_prior/confounder_dict_faster_r50_voc_hazy_45.pth",
+      "matches_checkpoint_prototypes": true,
+      "shape": [
+        5,
+        45,
+        1024
+      ]
+    },
+    "current_source_head": "Shared2FCBBoxHead_NoDecouple_Interve",
+    "config_source": "checkpoint meta.cfg"
+  },
+  {
+    "name": "foc",
+    "source_checkpoint": "/data/qinhui/codes/mmdetection/ckpt/foc3/intervention/faster-r50_fpn_Mine_decouple_k15_fg_bceLoss_weight1/epoch_8.pth",
+    "checkpoint": "checkpoints/foc.pth",
+    "checkpoint_sha256": "7f731175651fc9455dccfd669f5707592a1995f57d597aaf1589c5917be41ee7",
+    "epoch": 8,
+    "config": "configs/paper/foc.py",
+    "detector": "FasterRCNN_FG",
+    "backbone": "ResNet_FG",
+    "bbox_head": "Shared2FCBBoxHead_Decouple_Interve",
+    "num_classes": 8,
+    "classes": [
+      "person",
+      "rider",
+      "car",
+      "truck",
+      "bus",
+      "train",
+      "motorcycle",
+      "bicycle"
+    ],
+    "learning_rate": 0.0025,
+    "foreground_loss_weight": 1,
+    "dictionary": {
+      "source": "/data/qinhui/codes/mmdetection/ckpt/foc_confounder_dict_k15_with_prior/confounder_dict_faster_r50_foc_45.pth",
+      "matches_checkpoint_prototypes": true,
+      "shape": [
+        8,
+        45,
+        1024
+      ]
+    },
+    "current_source_head": "Shared2FCBBoxHead_Decouple_Interve",
+    "config_source": "checkpoint meta.cfg"
+  },
+  {
+    "name": "rtts",
+    "source_checkpoint": "/data/qinhui/codes/mmdetection/ckpt/RTTS_split4/faster-rcnn_r50_fpn_1x_Mine_decouple_k15_fg_bceLoss_weight0.5/epoch_12.pth",
+    "checkpoint": "checkpoints/rtts.pth",
+    "checkpoint_sha256": "a6e38f1d6921eff9ff975332f994b16d26c248fd5fd5ba243e6c0995e909291d",
+    "epoch": 12,
+    "config": "configs/paper/rtts.py",
+    "detector": "FasterRCNN_FG",
+    "backbone": "ResNet_FG",
+    "bbox_head": "Shared2FCBBoxHead_Decouple_Interve",
+    "num_classes": 5,
+    "classes": [
+      "bicycle",
+      "bus",
+      "car",
+      "motorbike",
+      "person"
+    ],
+    "learning_rate": 0.01,
+    "foreground_loss_weight": 0.5,
+    "dictionary": {
+      "source": "/data/qinhui/codes/mmdetection/ckpt/rtts_confounder_dict_k15_with_prior/confounder_dict_faster_r50_rtts_split4.pth",
+      "matches_checkpoint_prototypes": true,
+      "shape": [
+        5,
+        15,
+        1024
+      ]
+    },
+    "current_source_head": "Shared2FCBBoxHead_Decouple_Interve",
+    "config_source": "checkpoint meta.cfg"
+  }
+]
